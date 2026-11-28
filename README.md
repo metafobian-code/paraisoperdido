@@ -4,12 +4,15 @@ Reinterpretación futurista de la ilustración de Gustave Doré para *El paraís
 
 La imagen base se generó con Qwen. Toda la animación, el holograma y el sonido están hechos con código (Python + OpenCV + ffmpeg), sin IA generativa de video.
 
+▶️ **Verlo en línea (con sonido):** https://metafobian-code.github.io/paraisoperdido/
+
 ![Imagen fija](output/diablo_holograma.png)
 
 ## Contenido
 
 | Archivo | Descripción |
 |---|---|
+| `index.html` | Página para ver el video en el navegador. |
 | `output/diablo_futurista.mp4` | Video final: 32 s, 1920×1072, 24 fps, con sonido. Se repite en loop sin cortes. |
 | `output/diablo_holograma.png` | Imagen fija con la pantalla holográfica (2752×1536). |
 | `output/diablo_limpio.png` | Imagen base sin la firma copiada de Doré. |
